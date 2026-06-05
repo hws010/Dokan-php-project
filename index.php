@@ -2,19 +2,20 @@
 
 require("functions.php");
 require "Database.php";
-//require "router.php";
+require "Response.php";
+require "router.php";
 
 
 
 
+//dd($posts);
 
 
-$db = new Database();
-
+/*
 echo "<ul>";
-foreach($db->query("SELECT * FROM posts;") as $post){
-    echo "<ul>" . $post['id'];
+foreach($posts as $post){
+    echo "<ul>" . $post['ID'];
     echo "<li> {$post['title']} </li>";
     echo "</ul>";
 }
-echo "</ul>";
+echo "</ul>";*/
